@@ -4,7 +4,7 @@
 The objective of this project is to automatically classify news articles as either fake or real. 
 -I used text preprocessing, TF-IDF feature extraction, and machine learning models to solve this problem.
 
-Commits Done are:- 
+Steps are:- 
 Initial Dataset Setup
 Added Text Preprocessing
 Implemented TF-IDF
